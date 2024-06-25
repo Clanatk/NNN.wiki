@@ -3,10 +3,6 @@
 <!-- TODO break out into categories -->
 <!-- TODO Expound on each category, provide links to articles explaining WHY each thing is a best practice. -->
 
-Sure, here's a categorized outline for the SQL Best Practices document, designed with beginners in mind:
-
-# SQL Best Practices
-
 ## Introduction
 This document provides best practices for writing SQL code, using ANSI standards. Examples will be provided in T-SQL.
 
@@ -44,7 +40,6 @@ CREATE TABLE Employee (
     Email VARCHAR(100) NOT NULL
 );
 ```
-
 ## Common SQL Operations
 ### SELECT
 ```sql
@@ -176,9 +171,3 @@ SELECT FirstName, LastName
 FROM Employee
 WHERE DateOfBirth > '1980-01-01';
 ```
-
-By following these best practices, you can write clean, efficient, and maintainable SQL code.
-
----
-
-This categorized structure should help beginners navigate the document more easily and understand the different aspects of writing good SQL code.
